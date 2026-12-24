@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """Run the CLC-v1 §8.5 Resolve vectors (rev CLC-1.11) against clc_semantics."""
 
 import json

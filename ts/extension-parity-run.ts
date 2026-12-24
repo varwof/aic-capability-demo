@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
+
 // Emit canonical extension-API outputs for cross-language parity checks.
 // Run: node --experimental-strip-types ts/extension-parity-run.ts
 

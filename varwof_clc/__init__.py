@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """Preview package facade for the Varwof capability-language semantics."""
 
 from __future__ import annotations

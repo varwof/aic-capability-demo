@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """Run the CLC-v1 §7.1 ConstraintUnion vectors (rev CLC-1.12)."""
 
 import json

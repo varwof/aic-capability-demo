@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
+
 // CLC-v1 vectors runner (TypeScript) — reads vectors.json and runs it against
 // the TS semantics implementation.
 //

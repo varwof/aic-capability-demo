@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
+
 // Synchronous SHA-256 for the browser build. CLC uses only sha256 here.
 import { Buffer } from "./buffer.ts";
 

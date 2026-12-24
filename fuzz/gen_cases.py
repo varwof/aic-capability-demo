@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """CLC differential fuzz: axis-directed case generator.
 
 Emits JSONL cases, one per line:

@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """RFC 8785 (JCS) cross-implementation check for the CLC-1.6 canonicalization
 (rev CLC-1.6).
 

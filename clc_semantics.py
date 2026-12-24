@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """
 CLC-v1 Capability Language Core - Python reference implementation.
 
@@ -147,7 +150,10 @@ RECOGNIZED_CONSTRAINT_IDENTITIES = {
 # the received token (an exactly-representable value such as 1e100 is refused),
 # number identity is the JSON number not its spelling (-0 ≡ 0, 1e3 ≡ 1000), and
 # a non-integer token is pinned to its IEEE-754 binary64 value.)
-CLC_REVISION = "CLC-1.19"
+# (rev CLC-1.20 · 2026-12-23: corrective — class-position wildcard is refused
+# as unsupported_wildcard before namespace comparison, and the §9 pre-check
+# order is pinned across the Python and TypeScript ports.)
+CLC_REVISION = "CLC-1.20"
 # §6.2 step 4: bounds on the JCS-serialized params form.
 MAX_PARAMS_SERIALIZED_BYTES = 512
 MAX_PARAMS_NESTING = 32
@@ -1931,6 +1937,11 @@ def authorize_json_text(grants: list, op_id: str, raw_params: str = "") -> dict:
     the inputs §6.2 refuses, because a lone surrogate escape or an invalid UTF-8
     octet is replaced rather than preserved by a general-purpose decoder
     (§6.2 item 7)."""
+    # §9 (clc-1.20) order: the grant-side pre-check resolves first, then the
+    # §6.2 boundary checks on the received text, then step 1's
+    # operation-identifier validation.
+    if not any(g and g.get("id") for g in grants):
+        return {"verdict": VERDICT_DENY, "reason": "capability_not_authorized"}
     params = None
     if raw_params:
         try:

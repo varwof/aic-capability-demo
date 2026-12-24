@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
+
 // CLC differential fuzz: TypeScript runner (Node, zero deps).
 //
 // Reads the generator's JSONL and, for every case, evaluates BOTH paths with

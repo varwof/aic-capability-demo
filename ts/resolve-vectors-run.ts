@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
+
 // CLC-v1 §8.5 Resolve vectors runner (rev CLC-1.11).
 // Reads resolve-vectors.json, runs resolve() on the input decision and asserts
 // the resulting verdict, resolved reason and (when present) the obligation set.

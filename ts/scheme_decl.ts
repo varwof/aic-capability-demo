@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: Apache-2.0
 // SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
 //
 // CLC-1.19 scheme declaration pilot: the `quantity` domain.
 // Mirrors register/internal/schemedecl and the Python scheme_decl.py: validate

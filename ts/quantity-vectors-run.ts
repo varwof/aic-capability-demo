@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: Apache-2.0
 // SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
 //
 // Run the CLC-1.19 quantity corpus against the sample scheme declaration.
 

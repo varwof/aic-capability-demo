@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
+
 // Combined coverage entry: runs every TypeScript conformance/extension runner
 // in one process so Node's built-in coverage reports one aggregate result.
 //

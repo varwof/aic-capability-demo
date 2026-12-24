@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """
 CLC-D containment vectors runner - reads containment-vectors.json
 (draft-wei-clc-ext-00 §7) and runs them against the Python contains().

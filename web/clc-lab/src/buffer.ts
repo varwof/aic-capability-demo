@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
+
 // Minimal synchronous Buffer compatibility layer for the CLC browser lab.
 // It implements only the Buffer surface consumed by clc_semantics.ts.
 const encoder = new TextEncoder();

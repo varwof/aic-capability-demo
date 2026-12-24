@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
+
 // Edge-case checks a JSON corpus cannot carry (rev CLC-1.4): JSON cannot
 // represent non-finite numbers, so "a value no bound check can compare must
 // not become an allow" is pinned here.  Run: node --experimental-strip-types ts/edge_test.ts

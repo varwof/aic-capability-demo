@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 # Generate gateway.json from the template using your local CA/cert paths.
 # Usage: ./setup.sh --gateway-cert CERT --gateway-key KEY --jwt-ca CA [--port 9443]
 set -euo pipefail

@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """Run the CLC-D §13.11 AuthorizeWithChain vectors (rev CLC-1.13)."""
 
 import json

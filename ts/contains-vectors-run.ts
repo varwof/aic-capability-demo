@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
+
 // CLC-D containment vectors runner (TypeScript) — reads
 // containment-vectors.json (draft-wei-clc-ext-00 §7) and runs it against the
 // TS contains().  Asserts BOTH contains and the resolved reason code

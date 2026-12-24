@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
+
 // Positive/negative checks for the CLC extensions ported to Python/TS.
 // Run: node --experimental-strip-types ts/extended_test.ts
 
@@ -169,6 +172,15 @@ check('authorizeJSONText keeps an absent params object',
 check('authorizeJSONText refuses duplicate object members',
     clc.authorizeJSONText([GRANT], GID, '{"limit":1,"limit":2}').reason,
     'invalid_params_duplicate_key: "limit"');
+expectError('class-position wildcard is refused', 'unsupported_wildcard',
+    () => clc.validateCapabilityID('std/database-v1:*'));
+check('absent-grant pre-check precedes raw boundary',
+    clc.authorizeJSONText([], 'bad:op', '{"limit":1,"limit":2}'),
+    { verdict: clc.VERDICT_DENY, reason: 'capability_not_authorized' });
+check('raw boundary precedes operation-id validation',
+    (clc.authorizeJSONText([GRANT], 'bad:op', '{"limit":1,"limit":2}').reason ?? '')
+        .split(':', 1)[0],
+    'invalid_params_duplicate_key');
 
 expectOk('constraintWithin accepts a narrower value',
     () => clc.constraintWithin(5, 10));
@@ -759,7 +771,7 @@ const schemeBase: scheme.Declaration = {
     '@version': 'CLC-SCHEME-v1',
     scheme: 'std/payments-v1',
     declaration_id: 'std/payments-v1@test',
-    clc_revision: 'CLC-1.19',
+    clc_revision: 'CLC-1.20',
     capabilities: {
         transfer: {
             params: {

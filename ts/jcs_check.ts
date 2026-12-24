@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
+
 // RFC 8785 (JCS) cross-implementation check for the CLC-1.6 canonicalization
 // (rev CLC-1.6).  Pins the review reproducer: Go's json.Marshal HTML-escaped
 // `&` to `\u0026`, so the material-projection digest and `clc-action:`

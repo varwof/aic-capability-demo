@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: Apache-2.0
 // SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
 //
 // Run the symmetry corpus (authorization + action identity) in TypeScript.
 // Evidence-block vectors are evaluated with evidence_semantics.ts.

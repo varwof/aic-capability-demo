@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 # Build the four binaries needed to run this demo from pinned commits.
 # Outputs ./bin/{gen-capability,client,varwof,gateway-http}.
 # Requires Go 1.26+ and git. Binaries resolve from published modules (no

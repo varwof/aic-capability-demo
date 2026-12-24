@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """CLC-D Contains parity checks against the Go reference (draft-wei-clc-ext-00 §4).
 
 Mirrors register/semantics/contains_test.go case-for-case.  Run:

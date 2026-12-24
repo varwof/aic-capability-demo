@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """
 CLC-v1 §6.5 extended parameter-bound vectors runner (rev CLC-1.10) - reads
 param-bounds-vectors.json and runs them against the Python entails().

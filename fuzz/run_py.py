@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """CLC differential fuzz: Python runner.
 
 Reads the generator's JSONL and, for every case, evaluates BOTH paths with the

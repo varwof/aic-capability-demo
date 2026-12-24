@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """Edge-case checks that a JSON corpus cannot carry (rev CLC-1.4).
 
 JSON cannot represent NaN or +/-Infinity, so the "a value no bound check can

@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
+
 // CLC-v1 §7.1 ConstraintUnion vectors runner (rev CLC-1.12).
 import { readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';

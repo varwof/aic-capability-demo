@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """Positive/negative checks for the CLC extensions ported to Python/TS.
 
 These cover behavior outside the JSON conformance corpora: decision records,
@@ -155,6 +158,15 @@ check("authorize_json_text keeps an absent params object",
 check("authorize_json_text refuses duplicate object members",
       clc.authorize_json_text([GRANT], GID, '{"limit":1,"limit":2}')["reason"],
       'invalid_params_duplicate_key: "limit"')
+expect_error("class-position wildcard is refused", "unsupported_wildcard",
+             lambda: clc.validate_capability_id("std/database-v1:*"))
+check("absent-grant pre-check precedes raw boundary",
+      clc.authorize_json_text([], "bad:op", '{"limit":1,"limit":2}'),
+      {"verdict": clc.VERDICT_DENY, "reason": "capability_not_authorized"})
+check("raw boundary precedes operation-id validation",
+      clc.authorize_json_text([GRANT], "bad:op", '{"limit":1,"limit":2}')["reason"]
+      .split(":", 1)[0],
+      "invalid_params_duplicate_key")
 
 expect_ok("constraint_within accepts a narrower value",
           lambda: clc.constraint_within(5, 10))
@@ -747,7 +759,7 @@ scheme_base = {
     "@version": "CLC-SCHEME-v1",
     "scheme": "std/payments-v1",
     "declaration_id": "std/payments-v1@test",
-    "clc_revision": "CLC-1.19",
+    "clc_revision": "CLC-1.20",
     "capabilities": {
         "transfer": {
             "params": {

@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """Validate §13.8.1 obligations 6/7 declarations (Python mirror of the Go
 runner): the declarations conform, they cover exactly the profiles the
 cross-walk corpora use, and every negative case produces its declared code."""

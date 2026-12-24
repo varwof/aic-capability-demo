@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """OCMP offline profile (R2–R7), mirroring register/ocmp."""
 
 from __future__ import annotations

@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """Run the CLC-v1 §6.6 BoundMeet vectors (rev CLC-1.14)."""
 
 import json

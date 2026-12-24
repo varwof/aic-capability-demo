@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
+
 // §6.6 BoundMeet property test (TypeScript side, rev CLC-1.15).
 //
 // Runs the deterministic case list shared with the Go and Python

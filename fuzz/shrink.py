@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """CLC differential fuzz: finding minimizer (ddmin over raw structure).
 
 Usage: shrink.py <cases.jsonl> <py.jsonl> <ts.jsonl> <go.jsonl> <case_id>

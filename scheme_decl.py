@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """CLC-1.19 scheme declaration pilot: the `quantity` domain.
 
 Mirrors register/internal/schemedecl: a declaration is validated (closed shape,

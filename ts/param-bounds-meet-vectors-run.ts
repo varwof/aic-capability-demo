@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
+
 // CLC-v1 §6.6 BoundMeet vectors runner (rev CLC-1.14).
 import { readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';

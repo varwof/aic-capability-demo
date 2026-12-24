@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: Apache-2.0
 // SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
 //
 // Validate §13.8.1 obligations 6/7 declarations (TypeScript mirror).
 

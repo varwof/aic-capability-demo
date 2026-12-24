@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
+
 import * as clc from "../../../ts/clc_semantics.ts";
 import type { Decision, Grant, Operation, Resolution } from "../../../ts/clc_semantics.ts";
 

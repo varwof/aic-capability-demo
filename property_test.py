@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """P11 property test (Python side) — "composition narrows only" (CLC-v1 §7).
 
 Runs the deterministic case list shared with the Go implementation

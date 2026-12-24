@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+# SPDX-License-Identifier: Apache-2.0
+
 """Run the symmetry corpus (authorization + action identity) in Python.
 
 The evidence-block vectors are evaluated with evidence_semantics.py (four

@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Jijie Wei (varwof)
+// SPDX-License-Identifier: Apache-2.0
+
 // CLC-D containment forward-closure property runner (TypeScript).
 //
 // For each case (parent P, child C) and every operation o in the shared `ops`
